@@ -1,86 +1,28 @@
-# Alumni: former members. Fields: name, role (while in the group), period, now (current position, optional).
-# [A COMPLETAR] períodos e situação atual.
-- name: Liacir dos Santos Lucena
-  role: "Founder and coordinator of CISCPET (in memoriam)"
-  period: ""
-  now: ""
-- name: Joaquim Elias de Freitas
-  role: "Professor"
-  period: ""
-  now: ""
-- name: Marcos V. C. Henriques
-  role: "Professor"
-  period: ""
-  now: ""
-- name: Sérgio Luiz E. F. da Silva
-  role: "Ph.D. student"
-  period: ""
-  now: ""
-- name: Edwin Humberto Fagua Duarte
-  role: "Ph.D. student"
-  period: ""
-  now: ""
-- name: Paulo Douglas Santos de Lima
-  role: "M.Sc. and Ph.D. student"
-  period: ""
-  now: ""
-- name: Carlos Alexandre N. da Costa
-  role: "Postdoctoral researcher"
-  period: ""
-  now: ""
-- name: Pedro Tiago C. Carvalho
-  role: "Postdoctoral researcher"
-  period: ""
-  now: ""
-- name: João Paulo Dal Molin
-  role: "Postdoctoral researcher"
-  period: ""
-  now: ""
-- name: Wagner de Almeida Barbosa
-  role: "Ph.D. student"
-  period: ""
-  now: ""
-- name: Danyelle Priscila da Silva
-  role: "Ph.D. student"
-  period: ""
-  now: ""
-- name: Igo Pedro de Lima
-  role: "Ph.D. student"
-  period: ""
-  now: ""
-- name: Danilo Santos Cruz
-  role: "Ph.D. student"
-  period: ""
-  now: ""
-- name: Rutinaldo Aguiar Nascimento
-  role: "Ph.D. student"
-  period: ""
-  now: ""
-- name: Juli Sergine Tavares Teixeira
-  role: "Ph.D. student"
-  period: ""
-  now: ""
-- name: Francisco Wilton de Freitas Silva
-  role: "Ph.D. student"
-  period: ""
-  now: ""
-- name: Danielle Cristina Costa de Souza
-  role: "Ph.D. student"
-  period: ""
-  now: ""
-- name: Suzane Adrielly da Silva
-  role: "M.Sc. student"
-  period: ""
-  now: ""
-- name: Rafael Alves de Azevedo de Paula
-  role: "M.Sc. student"
-  period: ""
-  now: ""
-- name: Raphael Carvalho de Lucena Rêgo
-  role: "M.Sc. student"
-  period: ""
-  now: ""
-- name: Rodrigo Fernandes Guimarães
-  role: "M.Sc. student"
-  period: ""
-  now: ""
+# Alumni page section: names only, grouped by category, alphabetical by first name (no dates).
+- group: "Former faculty members"
+  names:
+    - Joaquim Elias de Freitas
+    - Liacir dos Santos Lucena (founder and first coordinator, in memoriam)
+    - Marcos V. C. Henriques
+- group: "Former postdoctoral researchers"
+  names:
+    - Carlos Alexandre N. da Costa
+    - João Paulo Dal Molin
+    - Pedro Tiago C. Carvalho
+- group: "Former postgraduate researchers"
+  names:
+    - Danilo Santos Cruz
+    - Danielle Cristina Costa de Souza
+    - Danyelle Priscila da Silva
+    - Edwin Humberto Fagua Duarte
+    - Francisco Wilton de Freitas Silva
+    - Igo Pedro de Lima
+    - Juli Sergine Tavares Teixeira
+    - Paulo Douglas Santos de Lima
+    - Rafael Alves de Azevedo de Paula
+    - Raphael Carvalho de Lucena Rêgo
+    - Rodrigo Fernandes Guimarães
+    - Rutinaldo Aguiar Nascimento
+    - Sérgio Luiz E. F. da Silva
+    - Suzane Adrielly da Silva
+    - Wagner de Almeida Barbosa

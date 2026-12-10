@@ -117,4 +117,7 @@ span.todo { display: inline; padding: 1px 6px; border-left: 0; }
 .project-list li { margin: 0 0 22px; }
 .project-list .project-meta { display: block; color: var(--muted); font-size: .92rem; margin-top: 2px; }
 .project-list p { margin: 6px 0 0; }
-.alumni-list li { margin: 8px 0; }
+.alumni-group { font-size: 1.1rem; margin: 22px 0 6px; color: var(--muted); font-weight: 600; }
+.alumni-list { columns: 2; column-gap: 40px; max-width: 760px; }
+.alumni-list li { margin: 4px 0; break-inside: avoid; }
+@media (max-width: 640px) { .alumni-list { columns: 1; } }
