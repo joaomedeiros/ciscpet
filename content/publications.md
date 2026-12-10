@@ -130,7 +130,7 @@ Journal articles and conference papers by members of the group, followed by the 
 
 ## Theses and dissertations
 
-Supervised by researchers of the group in the Graduate Program in Physics (PPGF) and the Graduate Program in Petroleum Science and Engineering (PPGCEP) of UFRN.
+Supervised by researchers of the group, or developed in close collaboration with it, in the Graduate Programs in Physics (PPGF), Petroleum Science and Engineering (PPGCEP) and Electrical and Computer Engineering (PPGEEC) of UFRN.
 
 ### 2025
 
@@ -139,6 +139,7 @@ Supervised by researchers of the group in the Graduate Program in Physics (PPGF)
 - **Paulo Vitor de Queiroz Ferreira** — *Uma abordagem de aprendizado profundo para inversão sísmica time-lapse com dados esparsos*. M.Sc. dissertation, PPGF/UFRN. Supervisor: J. M. de Araújo.
 - **Yuri Medeiros de Faria** — *Um estudo comparativo de métodos de inversão de forma de onda completa orientados para o alvo: PGF e RPGF*. M.Sc. dissertation, PPGCEP/UFRN. Supervisor: J. M. de Araújo.
 - **Diogo Henrique Gonçalves Duarte** — *Redes neurais para propagação de ondas*. Ph.D. thesis, PPGF/UFRN. Supervisor: J. M. de Araújo.
+- **Katerine de Jesus Rincon Perez** — *Aplicações de aprendizagem profunda em geofísica: casamento de dados e inversão*. Ph.D. thesis, PPGEEC/UFRN. Supervisor: S. Xavier-de-Souza; developed in collaboration with the group.
 - **Danielle Cristina Costa de Souza** — *Análise tempo-frequência com a transformada W q-gaussiana em reservatórios não convencionais de petróleo e gás*. Ph.D. thesis, PPGCEP/UFRN. Supervisor: G. Corso.
 
 ### 2024
