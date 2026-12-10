@@ -12,7 +12,7 @@ Lagoa Nova, Natal/RN
 CEP 59078-970
 Brazil
 
-E-mail: <span class="todo">[A COMPLETAR]</span>
+E-mail: joaomedeiros@fisica.ufrn.br (Prof. João Medeiros de Araújo, coordinator)
 
 ## Join us
 
