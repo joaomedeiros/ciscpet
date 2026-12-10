@@ -1,0 +1,104 @@
+/* CISCPET — site styles. Colors follow the previous Joomla site: dark blue→purple header/footer, white content. */
+
+:root {
+  --grad-start: #1f2b6b;
+  --grad-end: #4a3c8a;
+  --text: #1d1d1f;
+  --muted: #555;
+  --link: #1f4bb3;
+  --rule: #e3e3e8;
+  --max: 1100px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--text); background: #fff; line-height: 1.6; font-size: 17px; }
+a { color: var(--link); }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+
+.container { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+.site-header {
+  background: linear-gradient(135deg, var(--grad-start), var(--grad-end));
+  color: #fff;
+  padding: 18px 0 0;
+}
+.site-header .brand { display: inline-block; margin: 0 0 8px -8px; }
+.site-header .brand img { width: 360px; max-width: 70vw; height: auto; display: block; }
+
+.site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
+.site-nav > ul > li { position: relative; }
+.site-nav a { display: block; color: #fff; text-decoration: none; padding: 10px 14px 12px; font-size: 17px; }
+.site-nav > ul > li:first-child > a { padding-left: 0; }
+.site-nav > ul > li.active > a { text-decoration: underline; text-underline-offset: 6px; }
+.site-nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.site-nav .has-children > a::after { content: " ▾"; font-size: .8em; }
+
+.site-nav .submenu {
+  display: none; position: absolute; left: 0; top: 100%; z-index: 10;
+  flex-direction: column; min-width: 300px;
+  background: #fff; border: 1px solid var(--rule); border-radius: 4px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.15);
+}
+.site-nav .has-children:hover .submenu,
+.site-nav .has-children:focus-within .submenu { display: flex; }
+.site-nav .submenu a { color: var(--text); padding: 10px 16px; font-size: 16px; }
+.site-nav .submenu a:hover { background: #f2f2f6; text-decoration: none; }
+.site-nav .submenu li.active a { font-weight: 600; }
+
+/* Content */
+main.container { padding-top: 28px; padding-bottom: 48px; min-height: 50vh; }
+.page h1 { font-size: 2.1rem; margin: 0 0 20px; line-height: 1.2; }
+.page h2 { font-size: 1.45rem; margin: 32px 0 10px; }
+.page p { text-align: justify; max-width: 900px; }
+.page ul, .page ol { max-width: 900px; }
+.page figure { margin: 28px 0; text-align: center; }
+.page figure img, .page p > img { display: block; margin: 0 auto; }
+.page figcaption { font-size: .9rem; color: var(--muted); margin-top: 6px; }
+.hero-figure { margin-top: 32px; }
+
+.page-list { padding-left: 20px; }
+.page-list li { margin: 6px 0; }
+
+/* Team */
+.team-group { margin-top: 36px; }
+.team-grid {
+  list-style: none; padding: 0; margin: 20px 0 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 36px 24px;
+}
+.member { text-align: center; }
+.member img, .member-placeholder {
+  display: block; width: 180px; height: 220px; object-fit: cover; margin: 0 auto 12px;
+  border-radius: 4px; background: #e9e9ef;
+}
+.member-name { display: block; font-weight: 700; }
+.member-title { display: block; color: var(--muted); font-size: .95rem; margin-top: 2px; }
+
+/* Publications */
+.page h2 + ul li { margin-bottom: 12px; }
+
+/* Footer */
+.site-footer {
+  background: linear-gradient(135deg, var(--grad-start), var(--grad-end));
+  color: #fff; padding: 32px 0 28px; margin-top: 24px;
+}
+.footer-logos { display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; margin-bottom: 22px; }
+.footer-logos img { height: 80px; width: auto; display: block; }
+.footer-text { margin: 0; font-size: .95rem; }
+.footer-text a { color: #fff; }
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .site-nav a { padding: 8px 10px 10px; font-size: 15px; }
+  .site-nav > ul > li:first-child > a { padding-left: 10px; }
+  /* On small screens the Research entry links to the overview page, which lists the three areas. */
+  .site-nav .has-children .submenu,
+  .site-nav .has-children:hover .submenu,
+  .site-nav .has-children:focus-within .submenu { display: none; }
+  .site-nav .has-children > a::after { content: ""; }
+  .page p { text-align: left; }
+  .footer-logos img { height: 60px; }
+}
