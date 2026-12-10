@@ -102,3 +102,25 @@ main.container { padding-top: 28px; padding-bottom: 48px; min-height: 50vh; }
   .page p { text-align: left; }
   .footer-logos img { height: 60px; }
 }
+
+/* Placeholders for content still to be supplied (remove class when done) */
+.todo { background: #fff4d6; border-left: 4px solid #e0a800; padding: 8px 12px; margin: 12px 0; font-size: .95rem; color: #5a4400; }
+span.todo { display: inline; padding: 1px 6px; border-left: 0; }
+
+/* Home */
+.home-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.home-links a { display: inline-block; padding: 10px 18px; border: 1px solid var(--grad-start); border-radius: 4px; text-decoration: none; color: var(--grad-start); font-weight: 600; }
+.home-links a:hover { background: var(--grad-start); color: #fff; text-decoration: none; }
+
+/* Projects and alumni */
+.project-list, .alumni-list { padding-left: 0; list-style: none; }
+.project-list li { margin: 0 0 22px; }
+.project-list .project-meta { display: block; color: var(--muted); font-size: .92rem; margin-top: 2px; }
+.project-list p { margin: 6px 0 0; }
+.alumni-group { font-size: 1.1rem; margin: 22px 0 6px; color: var(--muted); font-weight: 600; }
+.alumni-list { columns: 2; column-gap: 40px; max-width: 760px; }
+.alumni-list li { margin: 4px 0; break-inside: avoid; }
+@media (max-width: 640px) { .alumni-list { columns: 1; } }
+
+/* public build: hide editorial placeholders */
+.todo{display:none !important}
