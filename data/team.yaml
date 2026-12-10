@@ -10,16 +10,9 @@
     - name: Gilberto Corso
       title: Professor – UFRN
       photo: gilberto.png
-    # [A CONFIRMAR] docentes do site de 2019 — continuam no grupo?
-    - name: Joaquim Elias de Freitas
-      title: Professor – UFRN
-      photo: joaquim.png
     - name: Hugo A. D. do Nascimento
       title: Professor
       photo: hugo.png
-    - name: Marcos V. C. Henriques
-      title: Professor
-      photo: marcos.png
 - group: "Postdoctoral researchers"
   members:
     - name: Diogo Henrique Gonçalves Duarte
