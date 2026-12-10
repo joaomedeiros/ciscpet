@@ -1,0 +1,25 @@
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="{{ "/" | relURL }}" aria-label="CISCPET home">
+      <img src="{{ "images/logo.png" | relURL }}" alt="CISCPET" width="450" height="100">
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        {{ $current := . }}
+        {{ range .Site.Menus.main }}
+          {{ $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }}
+          <li class="{{ if .HasChildren }}has-children{{ end }}{{ if $active }} active{{ end }}">
+            <a href="{{ .URL }}">{{ .Name }}</a>
+            {{ if .HasChildren }}
+            <ul class="submenu">
+              {{ range .Children }}
+              <li{{ if $current.IsMenuCurrent "main" . }} class="active"{{ end }}><a href="{{ .URL }}">{{ .Name }}</a></li>
+              {{ end }}
+            </ul>
+            {{ end }}
+          </li>
+        {{ end }}
+      </ul>
+    </nav>
+  </div>
+</header>

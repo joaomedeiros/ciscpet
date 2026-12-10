@@ -1,0 +1,14 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-logos">
+      <a href="{{ .Site.Params.institutionURL }}"><img src="{{ "images/ufrn.png" | relURL }}" alt="UFRN" width="287" height="91"></a>
+      <a href="{{ .Site.Params.departmentURL }}"><img src="{{ "images/dfte.jpg" | relURL }}" alt="DFTE – Departamento de Física Teórica e Experimental" width="236" height="99"></a>
+    </div>
+    <p class="footer-text">
+      <a href="{{ .Site.Params.institutionURL }}">{{ .Site.Params.institution }}</a><br>
+      <a href="{{ .Site.Params.centerURL }}">{{ .Site.Params.center }}</a>,
+      <a href="{{ .Site.Params.departmentURL }}">{{ .Site.Params.department }}</a>,
+      {{ .Site.Params.addressLine }}
+    </p>
+  </div>
+</footer>

@@ -1,0 +1,9 @@
+{{ define "main" }}
+<article class="page">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <figure class="hero-figure">
+    <img src="{{ "images/seismic/shot_marmousi.png" | relURL }}" alt="Seismic shot gather, Marmousi model" width="668" height="190">
+  </figure>
+</article>
+{{ end }}

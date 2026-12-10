@@ -1,0 +1,57 @@
+baseURL = "https://ciscpet.fisica.ufrn.br/"
+languageCode = "en"
+title = "CISCPET"
+disableKinds = ["taxonomy", "term", "RSS"]
+enableRobotsTXT = true
+
+[params]
+  description = "CISCPET – Interdisciplinary Center for Advanced Studies on Complex Systems in Oil and Gas, UFRN. Research on Full-Waveform Inversion (FWI)."
+  fullName = "Centro Interdisciplinar de Estudos Avançados sobre Sistemas Complexos em Petróleo e Gás"
+  institution = "Universidade Federal do Rio Grande do Norte"
+  institutionURL = "https://www.ufrn.br/"
+  center = "Centro de Ciências Exatas e da Terra"
+  centerURL = "https://www.ccet.ufrn.br/"
+  department = "Departamento de Física"
+  departmentURL = "http://www.fisica.ufrn.br/"
+  addressLine = "Natal / RN, CEP 59078-970"
+
+[menus]
+  [[menus.main]]
+    name = "About us"
+    pageRef = "/"
+    weight = 10
+  [[menus.main]]
+    name = "Team"
+    pageRef = "/team"
+    weight = 20
+  [[menus.main]]
+    name = "Research"
+    identifier = "research"
+    pageRef = "/research"
+    weight = 30
+  [[menus.main]]
+    name = "Derivative-Free Optimization"
+    parent = "research"
+    pageRef = "/research/derivative-free-optimization"
+    weight = 31
+  [[menus.main]]
+    name = "Entropic Methods"
+    parent = "research"
+    pageRef = "/research/entropic-methods"
+    weight = 32
+  [[menus.main]]
+    name = "Optimization in time and frequency domains"
+    parent = "research"
+    pageRef = "/research/time-frequency-optimization"
+    weight = 33
+  [[menus.main]]
+    name = "Publications"
+    pageRef = "/publications"
+    weight = 40
+  [[menus.main]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 50
+
+[markup.goldmark.renderer]
+  unsafe = true

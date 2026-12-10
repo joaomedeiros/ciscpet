@@ -1,0 +1,37 @@
+# Team page. One block per group (group: "" hides the heading); members appear in this order.
+# photo: file name under static/images/team/ (leave empty for no photo).
+- group: ""
+  members:
+    - name: Liacir dos Santos Lucena
+      title: Prof. Ph.D.
+      photo: liacir.png
+    - name: João Medeiros
+      title: Prof. Ph.D.
+      photo: joao.png
+    - name: Gilberto Corso
+      title: Prof. Ph.D.
+      photo: gilberto.png
+    - name: Joaquim Elias de Freitas
+      title: Prof. Ph.D.
+      photo: joaquim.png
+    - name: Hugo A. D. do Nascimento
+      title: Prof. Ph.D.
+      photo: hugo.png
+    - name: Sérgio Luiz E. F. da Silva
+      title: Ph.D. student
+      photo: sergio.png
+    - name: Carlos Alexandre N. da Costa
+      title: Postdoctoral researcher
+      photo: carlos.png
+    - name: João Paulo Dal Molin
+      title: Postdoctoral researcher
+      photo: joao-paulo.png
+    - name: Pedro Tiago C. Carvalho
+      title: Postdoctoral researcher
+      photo: pedro.png
+    - name: Edwin Humberto Fagua Duarte
+      title: Ph.D. student
+      photo: edwin.png
+    - name: Marcos V. C. Henriques
+      title: Prof. Ph.D.
+      photo: marcos.png
