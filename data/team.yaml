@@ -1,25 +1,27 @@
-# Team page. One block per group (group: "" hides the heading); members appear in this order.
+# People page. One block per group; members appear in this order.
 # photo: file name under static/images/team/ (leave empty for no photo).
-- group: ""
+# [A COMPLETAR — João: membros atuais, títulos, quem saiu (mover para alumni.yaml). Lista abaixo é a do site antigo, de 2019.]
+- group: "Coordinator"
   members:
-    - name: Liacir dos Santos Lucena
-      title: Prof. Ph.D.
-      photo: liacir.png
-    - name: João Medeiros
-      title: Prof. Ph.D.
+    - name: João Medeiros de Araújo
+      title: Professor, Department of Physics – UFRN
       photo: joao.png
+- group: "Faculty"
+  members:
     - name: Gilberto Corso
-      title: Prof. Ph.D.
+      title: Professor – UFRN
       photo: gilberto.png
     - name: Joaquim Elias de Freitas
-      title: Prof. Ph.D.
+      title: Professor – UFRN
       photo: joaquim.png
     - name: Hugo A. D. do Nascimento
-      title: Prof. Ph.D.
+      title: Professor
       photo: hugo.png
-    - name: Sérgio Luiz E. F. da Silva
-      title: Ph.D. student
-      photo: sergio.png
+    - name: Marcos V. C. Henriques
+      title: Professor
+      photo: marcos.png
+- group: "Postdoctoral researchers"
+  members:
     - name: Carlos Alexandre N. da Costa
       title: Postdoctoral researcher
       photo: carlos.png
@@ -29,9 +31,11 @@
     - name: Pedro Tiago C. Carvalho
       title: Postdoctoral researcher
       photo: pedro.png
+- group: "Students"
+  members:
+    - name: Sérgio Luiz E. F. da Silva
+      title: Ph.D. student
+      photo: sergio.png
     - name: Edwin Humberto Fagua Duarte
       title: Ph.D. student
       photo: edwin.png
-    - name: Marcos V. C. Henriques
-      title: Prof. Ph.D.
-      photo: marcos.png

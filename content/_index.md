@@ -1,9 +1,10 @@
 ---
-title: "About us"
+title: "CISCPET"
+description: "CISCPET – Interdisciplinary Center for Advanced Studies on Complex Systems in Oil and Gas, Department of Physics, UFRN."
 ---
 
-The aim of our group is to contribute to get better Full-Waveform Inversion (FWI) performance by incorporating new methods, approaches and models, in which we have some expertise and competence.
+**CISCPET** (Centro Interdisciplinar de Estudos Avançados sobre Sistemas Complexos em Petróleo e Gás) is a research group at the Department of Physics of the Universidade Federal do Rio Grande do Norte (UFRN), Natal, Brazil. We work on Full-Waveform Inversion (FWI) and seismic imaging, combining physics, geophysics, applied mathematics, signal processing, machine learning and high-performance computing.
 
-Our group has more than 20 years of research experience in Petroleum Exploration and was responsible for some R&D projects about Exploration Geophysics, Seismic Signal Processing and Complexity in Oil Industry. It is composed essentially by physicists, statistical physicists, geophysicists, applied mathematicians and experts in Computer Science and HPC.
+Our group has more than 20 years of research experience in petroleum exploration and has carried out R&D projects on exploration geophysics, seismic signal processing and complexity in the oil industry, in partnership with industry and academic institutions.
 
-We intend to take advantage of our diverse knowledge backgrounds to apply the theories, techniques and concepts from Physics, Geophysics, Applied Mathematics, Numerical Analysis, Signal Processing, Computer Simulations, Wave propagation in disordered media and Complex Systems to obtain progress in FWI. The purpose is to join members efforts of our multidisciplinary team to study the FWI problem by focusing and gathering different approaches, new techniques and hybrid methods to get advances in the FWI optimization process. This is a challenging project that requires a strong research workforce in order to guarantee the quality of the results.
+Coordinator: Prof. João Medeiros de Araújo.

@@ -1,9 +1,14 @@
 {{ define "main" }}
 <article class="page">
-  <h1>{{ .Title }}</h1>
   {{ .Content }}
   <figure class="hero-figure">
     <img src="{{ "images/seismic/shot_marmousi.png" | relURL }}" alt="Seismic shot gather, Marmousi model" width="668" height="190">
   </figure>
+  <div class="home-links">
+    <a href="{{ "research/" | relURL }}">Research lines</a>
+    <a href="{{ "projects/" | relURL }}">Projects</a>
+    <a href="{{ "publications/" | relURL }}">Publications</a>
+    <a href="{{ "people/" | relURL }}">People</a>
+  </div>
 </article>
 {{ end }}

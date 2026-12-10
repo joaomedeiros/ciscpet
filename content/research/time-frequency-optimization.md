@@ -1,6 +1,6 @@
 ---
 title: "FWI - Optimization in time and in frequency domains"
-weight: 3
+weight: 13
 ---
 
 <!-- Note: the original text cites "one of our recent papers [1]" but the page has no reference list. -->

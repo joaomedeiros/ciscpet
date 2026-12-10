@@ -1,6 +1,6 @@
 ---
 title: "FWI - Entropic Methods"
-weight: 2
+weight: 12
 ---
 
 This research subproject aims to implement the concept of entropy within the objective function of the FWI. The philosophy behind this proposal is the following: previous experiments demonstrate that entropy of scattered signals is very sensitive to the structure of the geological model, but little sensitive to fluctuations in the environment or diffractive effects. Thus, we believe that entropy can give us a reasonable estimate of the measure of the difference between the actual model and the synthetic model produced by the FWI. In parallel, we intend to add or complement, within the objective function, other unconventional optimization models along with the entropy function.

@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+weight: 50
 ---
 
 <!-- Exactly as listed on the current site (last entry 2019). Author spellings kept as-is,

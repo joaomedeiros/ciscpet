@@ -1,0 +1,20 @@
+{{ define "main" }}
+<article class="page">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ $cur := where .Site.Data.projects "status" "current" }}
+  {{ $done := where .Site.Data.projects "status" "completed" }}
+  {{ with $cur }}
+  <h2>Current projects</h2>
+  <ul class="project-list">
+    {{ range . }}<li><strong>{{ .title }}</strong><span class="project-meta">{{ .period }} · {{ .funding }}</span>{{ with .description }}<p>{{ . }}</p>{{ end }}</li>{{ end }}
+  </ul>
+  {{ end }}
+  {{ with $done }}
+  <h2>Completed projects</h2>
+  <ul class="project-list">
+    {{ range . }}<li><strong>{{ .title }}</strong><span class="project-meta">{{ .period }} · {{ .funding }}</span>{{ with .description }}<p>{{ . }}</p>{{ end }}</li>{{ end }}
+  </ul>
+  {{ end }}
+</article>
+{{ end }}

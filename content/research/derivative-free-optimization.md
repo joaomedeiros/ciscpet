@@ -1,6 +1,6 @@
 ---
 title: "FWI - Derivative-Free Optimization"
-weight: 1
+weight: 11
 ---
 
 The Full Waveform Inversion is a nonlinear constrained optimization problem, in which one has to minimize an objective function that compares the synthetic and real data. The traditional approach rests on the calculus of gradients, such as Nonlinear Conjugate Gradient or quasi-Newton algorithms, that iteratively updates a single model by taking steps in the space of parameters. Since this problem usually admits infinite solutions, the FWI is classified as an ill-posed problem. The feasibility of FWI using standard techniques remains a challenge in practical cases. This fact encourages us to investigate the applicability of other numerical optimization techniques that do not require the use of gradients which are known as Derivative-Free Optimization (DFO) methods. The DFO was conceived to cope with objective functions that are not continuous or differentiable. Therefore, this subproject will investigate different DFO approaches for FWI that can be performed to improve convergence and reduce the computational time.

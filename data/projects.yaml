@@ -1,0 +1,21 @@
+# Projects page. status: current | completed. Do not name partner companies.
+- title: "Time-lapse (4D) seismic inversion for reservoir monitoring"
+  period: "2024 – present"
+  funding: "Industry partner (R&D agreement)"
+  status: current
+  description: "[A COMPLETAR] Development of 4D FWI strategies for OBN and streamer data."
+- title: "Machine learning for gradient conditioning in FWI"
+  period: "2025 – present"
+  funding: "Industry partner (R&D agreement)"
+  status: current
+  description: "[A COMPLETAR] ML-based adjoint-source and gradient conditioning, optimal-transport misfits."
+- title: "AVENIR – collaboration with USP/RCGI"
+  period: "2026 – present"
+  funding: "Academic partnership"
+  status: current
+  description: "[A COMPLETAR] Participation in Branch A of the AVENIR project (Devito-based simulation and inversion)."
+- title: "Entropic and derivative-free methods for FWI"
+  period: "2017 – 2020"
+  funding: "Industry partner"
+  status: completed
+  description: "[A COMPLETAR] The project that originated the group's first research lines (see Research)."

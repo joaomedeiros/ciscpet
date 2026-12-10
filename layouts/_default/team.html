@@ -15,5 +15,13 @@
     {{ end }}
   </ul>
   {{ end }}
+  {{ with .Site.Data.alumni }}
+  <h2 class="team-group">Alumni</h2>
+  <ul class="alumni-list">
+    {{ range . }}
+    <li><strong>{{ .name }}</strong>{{ with .role }} — {{ . }}{{ end }}{{ with .period }} ({{ . }}){{ end }}{{ with .now }}. Now: {{ . }}{{ end }}</li>
+    {{ end }}
+  </ul>
+  {{ end }}
 </article>
 {{ end }}
