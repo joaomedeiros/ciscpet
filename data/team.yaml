@@ -1,6 +1,5 @@
 # People page. One block per group; members appear in this order.
 # photo: file name under static/images/team/ (leave empty for no photo).
-# [A COMPLETAR — João: membros atuais, títulos, quem saiu (mover para alumni.yaml). Lista abaixo é a do site antigo, de 2019.]
 - group: "Coordinator"
   members:
     - name: João Medeiros de Araújo
@@ -11,6 +10,7 @@
     - name: Gilberto Corso
       title: Professor – UFRN
       photo: gilberto.png
+    # [A CONFIRMAR] docentes do site de 2019 — continuam no grupo?
     - name: Joaquim Elias de Freitas
       title: Professor – UFRN
       photo: joaquim.png
@@ -22,23 +22,50 @@
       photo: marcos.png
 - group: "Postdoctoral researchers"
   members:
+    - name: Diogo Henrique Gonçalves Duarte
+      title: Postdoctoral researcher
+      photo: ""
+    - name: Jaime Andrés Collazos González
+      title: Postdoctoral researcher
+      photo: ""
     - name: Katerine de Jesus Rincon Perez
       title: Postdoctoral researcher
       photo: ""
-    - name: Carlos Alexandre N. da Costa
+    - name: Ricardo [SOBRENOME A CONFIRMAR]
       title: Postdoctoral researcher
-      photo: carlos.png
-    - name: João Paulo Dal Molin
+      photo: ""
+    - name: Leonardo [SOBRENOME A CONFIRMAR]
       title: Postdoctoral researcher
-      photo: joao-paulo.png
-    - name: Pedro Tiago C. Carvalho
-      title: Postdoctoral researcher
-      photo: pedro.png
-- group: "Students"
+      photo: ""
+- group: "Ph.D. students"
   members:
-    - name: Sérgio Luiz E. F. da Silva
-      title: Ph.D. student
-      photo: sergio.png
-    - name: Edwin Humberto Fagua Duarte
-      title: Ph.D. student
-      photo: edwin.png
+    - name: Caio Vitor de Souza Soares
+      title: Ph.D. student (PPGF)
+      photo: ""
+    - name: Marcos Davi Falcão Gadelha
+      title: Ph.D. student (PPGF)
+      photo: ""
+    - name: Matheus Felipe Freitas Tomaz
+      title: Ph.D. student (PPGF)
+      photo: ""
+    - name: Paulo Vitor de Queiroz Ferreira
+      title: Ph.D. student (PPGF)
+      photo: ""
+    - name: Yuri Medeiros de Faria
+      title: Ph.D. student (PPGF)
+      photo: ""
+    - name: Ramon de Oliveira Silva Junior
+      title: Ph.D. student (PPGF)
+      photo: ""
+    # [A CONFIRMAR] orientandos do Gilberto em temas não sísmicos — incluir?
+    - name: Francisco das Chagas Figueiredo Junior
+      title: Ph.D. student (PPGF)
+      photo: ""
+    - name: Shaydina Duarte Neves da Silva
+      title: Ph.D. student (PPGF)
+      photo: ""
+- group: "M.Sc. students"
+  members:
+    - name: Amannda Laura de Silva
+      title: M.Sc. student (PPGF)
+      photo: ""
