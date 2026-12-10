@@ -1,0 +1,414 @@
+The W Transform: an additional powerful tool for astrophysical time-series analysis
+PDS de Lima, DO Fontinele, RL Gomes, BL Martins, JM de Araújo, ...
+arXiv preprint arXiv:2611.32699
+2026
+
+Multiple-nullspace shuttling in time-lapse full waveform inversion
+PDS De Lima, A Bulcão, JM De Araújo, GA Catão, BP Dias, UJ Furtado, ...
+Fourth Conference on Seismic Inversion 2026 (1), 1-5
+2026
+
+Structure-Guided Gradient Preconditioning for Multi-Parameter Elastic Full-Waveform Inversion
+MG Gebre, JM De Araújo, C Bezerra
+First EAGE/SBGf Workshop on Seismic Processing 2026 (1), 1-5
+2026
+
+A Self‐Training U‐Net Approach for First‐Break Picking With Minimal Annotations
+A Meneses, RCF Araújo, G Corso, JM de Araújo, T Barros
+Geophysical Prospecting 74 (7), e70233
+2026
+
+Quantum physics-informed neural network for scattered wavefields
+DHG Duarte, PDS Lima, ABP Junior, JM Varela, JM Arajo, R Chaves
+International Journal of Modern Physics C, 2643009
+2026
+
+Source wavelet estimation with machine learning and generalized seismic wavelets
+RO Silva Junior, RCF Araujo, T Barros, JM de Araujo, S Xavier-de-Souza, ...
+JOURNAL OF APPLIED GEOPHYSICS 251
+2026
+
+Anomalous-diffusion synthesis of non-Gaussian reservoir anomalies for time-lapse seismic inversion
+AMS Nogueira, PV Ferreira, KR Perez, JM de Araújo, T Barros, ...
+arXiv preprint arXiv:2607.21854
+2026
+
+Advantages of Deep Learning vs. FWI for 4D seismic inversion using sparse OBN data
+KDJR Perez, P Ferreira, R Araujo, G Corso, JM de Araujo, J Lopez
+87th EAGE Annual Conference & Exhibition 2026 (1), 1-5
+2026
+
+A κ-Generalised Q-Least-Squares Reverse Time Migration with Deblurring Filters
+M Gadelha, SL Da Silva, JM De Araújo, S Xavier-de-Souza, T Barros
+87th EAGE Annual Conference & Exhibition 2026 (1), 1-5
+2026
+
+4D Seismic Denoising Using a Dual-Band WcGAN-GP Architecture
+JAC Gonzalez, KR Perez, EF Duarte, JM de Araujo, D Kiyashchenko
+87th EAGE Annual Conference & Exhibition 2026 (1), 1-5
+2026
+
+Time-Lapse Machine Learning Seismic Inversion with Elastic Data
+G Corso, AD da Costa, PVM Carvalho, MFF Tomaz, RCF Araújo, T Barros, ...
+87th EAGE Annual Conference & Exhibition 2026 (1), 1-5
+2026
+
+Target-oriented modelling and inversion using Recursive Patched Green Functions
+EF Duarte, J Schwarzrock, D da Silva, JM de Araujo, MS Ferreira
+Geophysical Journal International 245 (2), ggag077
+2026
+
+Physics-informed neural network for elastic wave-mode separation
+EAB Alves, PDS de Lima, DHG Duarte, MS Ferreira, JM de Araújo, ...
+Physical Review E 113 (2), 025503
+2026
+
+A robust sequential difference time-lapse seismic full-waveform inversion method
+MG Gebre, PDS de Lima, JM de Araújo
+International Meeting for Applied Geoscience and Energy (IMAGE)
+2026
+
+Self-assembled clusters of mutually repelling particles in confinement
+PDS de Lima, R De La Cour, K Gaff, JM de Araújo, SJ Cox, MS Ferreira, ...
+Physical Review E 112 (4), 044150
+2025
+
+Enhancing the weighted-averaged time-lapse full-waveform inversion with lp-norm
+PDS de Lima, MG Gebre, CG Bezerra, MS Ferreira, JM de Araújo
+SEG International Exposition and Annual Meeting, SEG-2025-4316271
+2025
+
+A robust sequential difference time-lapse seismic full-waveform inversion method
+M Geletu Gebre, PDS de Lima, JM de Araújo
+SEG International Exposition and Annual Meeting, SEG-2025-4314129
+2025
+
+Transmission properties of Kolakoski aperiodic phononic crystals
+PDS de Lima, ECM Tinoco, MPM de Sousa, JM de Araújo, FAL Santiago, ...
+Wave Motion 136, 103541
+2025
+
+AI-assisted 4D Seismic Inversion Using Very Sparse OBN Geometries
+P Ferreira, K Rincon, R Araujo, T Barros, G Corso, J De Araujo, J Lopez
+First EAGE/SBGf Workshop on Marine Seismic Acquisition 2025 (1), 1-5
+2025
+
+Preconditioning Full Wave Inversion Using Geological Structure-Oriented Gradient Filtering
+MG Gebre, DN Pinheiro, EF Duarte, CAN da Costa, RCF Araújo, ...
+IEEE Geoscience and Remote Sensing Letters 22, 1-5
+2025
+
+Time–frequency analysis with the q-Gaussian W transform
+DCC de Souza, PDS de Lima, JM de Araújo, G Corso
+Physica A: Statistical Mechanics and Its Applications 665, 130462
+2025
+
+Mamute: high-performance computing for geophysical methods
+JB Fernandes, ADS Oliveira, MCAT Silva, FH Santos-da-Silva, ...
+arXiv preprint arXiv:2502.12350
+2025
+
+Outlier-resistant physics-informed neural network
+DHG Duarte, PDS De Lima, JM De Araújo
+Physical Review E 111 (2), L023302
+2025
+
+Seismic trace interpolation based on the principle of reciprocity using a conditional generative adversarial network (cGAN)
+JA Collazos, KDJ Rincon, DN Pinheiro, MG Gebre, CAN da Costa, ...
+Journal of Geophysics and Engineering 21 (6), 1775-1790
+2024
+
+Self-assembled clusters of magnetically tilted dipoles
+PDS de Lima, A Lyons, A Irannezhad, JM de Araújo, S Hutzler, ...
+Physical Review E 110 (6), 064134
+2024
+
+Single-shot time-lapse target-oriented velocity inversion using machine learning
+K Rincon, RCF Araújo, MM Galvão, S Xavier-de-Souza, JM de Araújo, ...
+Applied Sciences 14 (21), 10047
+2024
+
+Bayesian time‐lapse full waveform inversion using Hamiltonian Monte Carlo
+PDS de Lima, MS Ferreira, G Corso, JM de Araújo
+Geophysical Prospecting 72 (9), 3381-3398
+2024
+
+A Portrait of the Rotation of Ultra-cool Dwarfs Revealed by TESS
+DO Fontinele, PDS de Lima, YS Messias, RL Gomes, CE Ferreira Lopes, ...
+The Astrophysical Journal 973 (2), 106
+2024
+
+DeLIA: A Dependability Library for Iterative Applications applied to parallel geophysical problems
+C Santana, RCF Araújo, IM Sardina, ÍAS Assis, T Barros, CP Bianchini, ...
+Computers & Geosciences 191, 105662
+2024
+
+Acoustic target-level full-waveform inversion: Applied to ocean-bottom seismic data
+CAN da Costa, JM de Araújo, DJ Verschuur, A Shoja
+International Meeting for Applied Geoscience & Energy Expanded Abstracts 43
+2024
+
+Time-lapse matching of OBN seismic data using 2D convolutional neural networks
+RCF Araújo, G Corso, S Xavier-de-Souza, JM de Araújo, T Barros
+International Meeting for Applied Geoscience & Energy Expanded Abstracts 43
+2024
+
+Estimation of Water Velocity and Receiver Position Changes in Time-Lapse Seismic Using Machine Learning
+RCF Araujo, G Corso, HAD Nascimento, SX Souza, JM Araujo, T Barros
+Brazilian Journal of Geophysics 42 (2), e2313
+2024
+
+A Comparison of U-Net with Conditional Generative Adversarial Networks and Cycle-Consistent Adversarial Networks for real seismic data interpolation: Tupi Field
+JAC Gonzalez, KJR Perez, T Barros, GF Corso, JM de Araújo
+Research, Society and Development 13 (7), e1613746226
+2024
+
+A Comparison of WaveNet and XGBoost for traditional direct wave propagation and seismic inversion using horizontal layer models
+JSTT Saldanha, JAC Gonzalez, PDS de Lima, HAD do Nascimento, ...
+Research, Society and Development 13 (5), e7213545797
+2024
+
+Inverse design from the catenary problem
+PDS de Lima, JM de Araújo, MS Ferreira
+European Journal of Physics 45 (3), 035007
+2024
+
+Bayesian sequential time-lapse full waveform inversion
+PD De Lima, MS Ferreira, G Corso, JM de Araújo
+Fifth EAGE Conference on Petroleum Geostatistics 2023 (1), 1-5
+2023
+
+Analysis of climate extremes indices in tropical South America through the RegCM4.7
+ML da Silva, CP de Oliveira, CMS e Silva, JM de Araujo
+International Journal of Climatology 43 (10), 4506-4531
+2023
+
+A Graph-Space Optimal Transport Approach Based on Kaniadakis κ-Gaussian Distribution for Inverse Problems Related to Wave Propagation
+SLEF da Silva, JM de Araújo, E De la Barra, G Corso
+Entropy 25 (7), 990
+2023
+
+Dynamic downscaling of climate simulations and projected changes in tropical South America using RegCM4.7
+ML da Silva, CP de Oliveira, CM Santos e Silva, JM de Araujo
+International Journal of Climatology 43 (7), 3391-3415
+2023
+
+Improving repeatability of 4D OBN data using interferometry by regularized multidimensional deconvolution
+CAN Da Costa, MG Gebre, T Barros, JL Lopez, JM De Araújo, ...
+84th EAGE Annual Conference & Exhibition 2023 (1), 1-5
+2023
+
+Seismic data interpolation with an iterative workflow and generative adversarial networks
+JC Gonzalez, CAN Da Costa, D Pinheiro, KR Perez, MG Gebre, ...
+84th EAGE Annual Conference & Exhibition 2023 (1), 1-5
+2023
+
+Acoustic full waveform inversion with Hamiltonian Monte Carlo method
+PDS de Lima, G Corso, MS Ferreira, JM de Araújo
+Physica A: Statistical Mechanics and its Applications 617, 128618
+2023
+
+Generalized statistics: Applications to data inverse problems with outlier-resistance
+GZ dos Santos Lima, JVT de Lima, JM de Araújo, G Corso, SLEF da Silva
+PLoS ONE 18 (3), e0282578
+2023
+
+Puzzle in inverse problems: Tsallis noise and Tsallis norm
+AAQ Silveira, RF de Souza, JS Maciel, JLS Costa, DT Santos, ...
+The European Physical Journal B 96 (3), 30
+2023
+
+Time-lapse OBN seismic data regularization using structural shaping model constraint: A modeling study on Brazilian Pre-salt
+MG Gebre, CAN da Costa, JM de Araújo, EF Duarte, D da Silva
+(no venue listed)
+2023
+
+FWI using Patched Green's Functions for target-oriented time-lapse inversion
+D da Silva, EF Duarte, JM de Araujo
+(no venue listed)
+2023
+
+Target-oriented wavefield calculation using Recursive Patched Green Functions
+EF Duarte, J Schwarzrock, D da Silva, JM de Araujo, M Ferreira
+International Meeting for Applied Geoscience and Energy (IMAGE)
+2023
+
+Full-waveform inversion of a Brazilian presalt ocean-bottom node data set using a concentric circle source geometry
+E Fagua Duarte, D da Silva, PT Carvalho, JM de Araújo, JL Lopez
+Geophysics 88 (1), B33-B46
+2023
+
+Performance assessment of Coupled Model Intercomparison Project Phase 5 models in tropical South America using TOPSIS-based method
+ML da Silva, CP de Oliveira, JM de Araújo, CMS Silva
+International Journal of Climatology 42 (16), 8290-8312
+2022
+
+Full-waveform inversion based on generalized Rényi entropy using patched Green's function techniques
+WA Barbosa, SLEF da Silva, E de la Barra, JM de Araújo
+PLoS ONE 17 (11), e0275416
+2022
+
+An outlier-resistant κ-generalized approach for robust physical parameter estimation
+SLEF da Silva, R Silva, GZ dos Santos Lima, JM de Araújo, G Corso
+Physica A: Statistical Mechanics and its Applications 600, 127554
+2022
+
+Full waveform inversion based on the non-parametric estimate of the probability distribution of the residuals
+PTC Carvalho, S da Silva, EF Duarte, R Brossier, G Corso, JM de Araújo
+Geophysical Journal International 229 (1), 35-55
+2022
+
+A microfluidic approach for synthesis and kinetic profiling of branched gold nanostructures
+Q Cai, V Castagnola, L Boselli, A Moura, H Lopez, W Zhang, ...
+Nanoscale Horizons 7 (3), 288-298
+2022
+
+A nanoscale shape-discovery framework supporting systematic investigations of shape-dependent biological effects and immunomodulation
+W Zhang, H Lopez, L Boselli, P Bigini, A Perez-Potti, Z Xie, V Castagnola, ...
+ACS Nano 16 (1), 1547-1559
+2022
+
+Multiscale q-FWI applied to circular shot OBN acquisition for accurate presalt velocity estimates
+SLEF da Silva, JL Lopez, JM de Araújo, G Corso
+SEG International Exposition and Annual Meeting, D011S030R002
+2021
+
+Target-oriented inversion using the patched Green's function method
+D da Silva, EF Duarte, W Almeida, M Ferreira, FA Moura, JM de Araújo
+Geophysics 86 (6), R811-R823
+2021
+
+Full-waveform inversion based on q-Laplace distribution
+SLEF da Silva, JM Araújo, G Corso
+Pure and Applied Geophysics 178 (9), 3415-3426
+2021
+
+Improving seismic inversion robustness via deformed Jackson Gaussian
+SA Silva, SLEF da Silva, RF de Souza, AA Marinho, JM de Araújo, ...
+Entropy 23 (8), 1081
+2021
+
+Magnetic nanoparticles hyperthermia in a non-adiabatic and radiating process
+CAM Iglesias, JCR De Araújo, J Xavier, RL Anders, JM De Araújo, ...
+Scientific Reports 11 (1), 11867
+2021
+
+Adding prior information in FWI through relative entropy
+DS Cruz, JM de Araújo, CAN da Costa, CCN da Silva
+Entropy 23 (5), 599
+2021
+
+Robust approaches for inverse problems based on Tsallis and Kaniadakis generalised statistics
+SLEF da Silva, GZ dos Santos Lima, EV Volpe, JM de Araújo, G Corso
+The European Physical Journal Plus 136 (5), 518
+2021
+
+Nonextensive statistical mechanics for robust physical parameter estimation: the role of entropic index
+JVT de Lima, SLEF da Silva, JM Araújo, G Corso, GZ Lima
+The European Physical Journal Plus 136 (3), 1-19
+2021
+
+Extensive and nonextensive statistics in seismic inversion
+SLEF da Silva, GZ dos Santos Lima, JM de Araújo, G Corso
+Physica A: Statistical Mechanics and its Applications 563, 125496
+2021
+
+On the relationship between morphology and conductivity in nanosheet networks
+S Barwich, JM de Araujo, A Rafferty, CG da Rocha, MS Ferreira, ...
+Carbon 171, 306-319
+2021
+
+An objective function based on q-Gaussian distribution for full-waveform inversion
+SL Da Silva, CA Da Costa, P Carvalho, J Araújo, L Lucena, G Corso
+EAGE 2020 Annual Conference & Exhibition Online 2020 (1), 1-5
+2020
+
+Target-Oriented Wave Propagator Using the Patched Green Function Method
+W Almeida, EF Duarte, A Moura, M Ferreira, JM de Araujo
+EAGE 2020 Annual Conference & Exhibition Online 2020 (1), 1-5
+2020
+
+An objective function for full-waveform inversion based on frequency-dependent offset-preconditioning
+SLEF da Silva, PTC Carvalho, CAN da Costa, JM de Araújo, G Corso
+PLoS ONE 15 (10), e0240999
+2020
+
+Patched Green's function method applied to acoustic wave propagation in disordered media: an interdisciplinary approach
+FA Moura, WA Barbosa, EF Duarte, DP Silva, MS Ferreira, LS Lucena, ...
+Journal of Geophysics and Engineering 17 (5), 914-922
+2020
+
+Seismic shot-encoding schemes for waveform inversion
+EF Duarte, CAN da Costa, JM de Araújo, Y Wang, Y Rao
+Journal of Geophysics and Engineering 17 (5), 906-913
+2020
+
+Robust full-waveform inversion using q-statistics
+SLEF da Silva, CAN da Costa, PTC Carvalho, JM de Araújo, ...
+Physica A: Statistical Mechanics and its Applications 548, 124473
+2020
+
+Full-waveform inversion based on Kaniadakis statistics
+SLEF da Silva, PTC Carvalho, JM de Araújo, G Corso
+Physical Review E 101 (5), 053311
+2020
+
+Tsallis entropy, likelihood, and the robust seismic inversion
+IP de Lima, SLEF da Silva, G Corso, JM de Araújo
+Entropy 22 (4), 464
+2020
+
+Progressive matching optimisation method for FWI
+FA Moura, SA Silva, JM de Araújo, LS Lucena
+Journal of Geophysics and Engineering 17 (2), 357-364
+2020
+
+Alternative encoding strategies for encoded simultaneous sources full waveform inversion in the time domain
+EF Duarte, CAN da Costa, JM de Araujo
+SEG International Exposition and Annual Meeting, D043S131R006
+2019
+
+Misfit function for full waveform inversion based on Shannon entropy for deeper velocity model updates
+SLEF da Silva, PTC Carvalho, CAN da Costa, JM de Araújo, G Corso
+SEG International Exposition and Annual Meeting, D033S055R001
+2019
+
+A hybrid regularization scheme combining Tikhonov stabilizer with Cauchy function for multiscale frequency domain full-waveform inversion
+RCL Rêgo, CAN da Costa, EF Duarte, SLEF da Silva, JM de Araújo, ...
+SEG International Exposition and Annual Meeting, D033S072R002
+2019
+
+Full-waveform inversion with fractality information of the subsurface
+P Carvalho, G Corso, S da Silva, J de Araújo, L Lucena, Y Wang
+SEG International Exposition and Annual Meeting, D023S010R006
+2019
+
+A Bayesian Approach for Full-waveform Inversion Using Wide-aperture Seismic Data
+SL Da Silva, P Carvalho, CA Da Costa, J Araújo, G Corso
+Petroleum Geostatistics 2019 (1), 1-5
+2019
+
+Sparsity of Synthetic Wave Fields in Curvelet Space
+M Henriques, G Corso, JM de Araújo, L Lucena
+81st EAGE Conference and Exhibition 2019
+2019
+
+Encoded Simultaneous Sources Full-Waveform Inversion based on the phase rotation of wavefield in the time domain
+EF Duarte, CAN da Costa, G Corso, JM de Araujo
+(no venue listed)
+2019
+
+Dynamic Relative Entropy Regularization for Full Waveform Inversion
+DS Cruz, JM de Araújo, CCN da Silva
+(no venue listed)
+2019
+
+Full-waveform inversion with subsurface fractal information and variable model uncertainties
+PTC Carvalho, G Corso, S da Silva, JM de Araujo, L Lucena
+SEG Technical Program Expanded Abstracts
+2019
+
+Estratégias de otimização de código para propagação de onda em FWI
+JM de Araújo, HAD do Nascimento, WAR Jradi, MVC Henriques, T Barros, ...
+(no venue listed)
+2018

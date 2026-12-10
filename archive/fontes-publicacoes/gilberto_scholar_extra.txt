@@ -1,0 +1,48 @@
+Items from Gilberto Corso's profile (2019–2026) related to geophysics / inverse problems that are NOT in João's list:
+
+Realistic 4D OBN seismic data simulation for Brazilian pre-salt settings
+E Fagua Duarte, D da Silva, J Schwarzrock, RCF Araujo, G Corso, ...
+SEG International Exposition and Annual Meeting, SEG-2025-4316516
+2025
+
+Hyperparameter determination for GAN-based seismic interpolator with variable neighborhood search
+DN Pinheiro, JC Gonzalez, G Corso, MG Gebre, CAN da Costa, ...
+Computers & Geosciences 192, 105689
+2024
+
+Seismic data interpolation with generative adversarial networks: the impact of hyperparameters on the learning process and the interpolated solution
+DN Pinheiro, G Corso, MG Gebre, JC Gonzalez, CAN da Costa
+(no venue listed)
+2023
+
+Microseismic event detection in noisy environments with instantaneous spectral Shannon entropy
+SLEF da Silva, G Corso
+Physical Review E 106 (1), 014133
+2022
+
+Nonextensive Gutenberg–Richter law and the connection between earthquakes and marsquakes
+SLEF da Silva, G Corso
+The European Physical Journal B 94 (1), 25
+2021
+
+Automatic Microseismic Event Detection in Noisy Environments from Unfiltered Seismic Signals Using Instantaneous Spectral Shannon Entropy
+SL Da Silva, P Carvalho, CA Da Costa, J Medeiros, G Corso
+EAGE 2020 Annual Conference & Exhibition Online 2020 (1), 1-5
+2020
+
+Using fish lateral line sensing to improve seismic acquisition and processing
+FW Freitas Silva, SLEF da Silva, MVC Henriques, G Corso
+PLoS ONE 14 (4), e0213847
+2019
+
+The acoustic 2-D wave equation in multi-scale transform domains
+MVC Henriques, G Corso, JE Freitas, FA Moura, LS Lucena
+(no venue listed)
+2019
+
+Bioinspired strategy for FWI using frequency alternate grouping
+S Lucena, G Corso (as listed on Scholar; the old site lists da Silva, de Araújo, Lucena, Corso)
+16th International Congress of the Brazilian Geophysical Society
+2019
+
+Left out (other fields of Gilberto's profile): soundscapes/ecology, neuroscience (ephaptic coupling, EEG), recurrence-plot microstates, marine turtles, otters.
